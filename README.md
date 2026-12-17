@@ -24,3 +24,5 @@ The read-only mirror is [`deploydoubles/monorepo-php-node`](https://github.com/d
 ## Maintainer
 
 Jan Peter Wiersma.
+
+Change-check marker: repository root.
