@@ -40,3 +40,5 @@ scripts/conformance.sh monorepo-php-node/api
 ## Maintainer
 
 Jan Peter Wiersma.
+
+Change-check marker: api only.
