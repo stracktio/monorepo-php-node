@@ -42,3 +42,5 @@ scripts/conformance.sh monorepo-php-node/api
 Jan Peter Wiersma.
 
 Change-check marker: api only.
+
+<!-- preview redeploy check 2026-12-18 -->
